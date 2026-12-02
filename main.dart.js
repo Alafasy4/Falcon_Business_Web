@@ -40104,7 +40104,7 @@ var $async$ame=A.p(function(d,e){if(d===1)return A.q(e,r)
 for(;;)switch(s){case 0:p=$.cX().b
 p===$&&A.a()
 s=3
-return A.n(p.gi5().zy(a,b,c),$async$ame)
+return A.n(p.gi5().zy(a,b,"https://alafasy4.github.io/Falcon_Business_Web/",c),$async$ame)
 case 3:q=e
 s=1
 break
@@ -124099,7 +124099,9 @@ if(o!=null)k.n(0,"Authorization","Bearer "+A.k(o))
 o=A.w(l,l)
 n=c.f
 if(n!=null)o.K(0,n)
-m=A.cM(a,0,null)
+n=c.d
+if(n!=null){n.toString
+o.n(0,"redirect_to",n)}m=A.cM(a,0,null)
 l=A.cP(m.ghA(),l,t.z)
 l.K(0,o)
 s=3
@@ -124224,18 +124226,18 @@ break
 case 6:case 1:return A.r(q,r)
 case 2:return A.q(o.at(-1),r)}})
 return A.t($async$EG,r)},
-zy(a,b,c){return this.ak0(a,b,c)},
-ak0(a,b,c){var s=0,r=A.u(t.W8),q,p=this,o,n,m,l,k,j,i
-var $async$zy=A.p(function(d,e){if(d===1)return A.q(e,r)
+zy(a,b,c,d){return this.ak0(a,b,c,d)},
+ak0(a,b,c,d){var s=0,r=A.u(t.W8),q,p=this,o,n,m,l,k,j,i
+var $async$zy=A.p(function(e,f){if(e===1)return A.q(f,r)
 for(;;)switch(s){case 0:s=3
 return A.n(p.Gi(),$async$zy)
-case 3:o=e
+case 3:o=f
 n=p.gwq()
 m=t.N
 l=A.a5(["captcha_token",null],m,t.u)
 s=4
-return A.n(n.q2(p.f+"/signup",B.li,A.Lm(A.a5(["email",b,"password",c,"data",a,"gotrue_meta_security",l,"code_challenge",o,"code_challenge_method",o!=null?"s256":null],m,t.z),p.r,null,null,null,null)),$async$zy)
-case 4:k=e
+return A.n(n.q2(p.f+"/signup",B.li,A.Lm(A.a5(["email",b,"password",d,"data",a,"gotrue_meta_security",l,"code_challenge",o,"code_challenge_method",o!=null?"s256":null],m,t.z),p.r,null,null,null,c)),$async$zy)
+case 4:k=f
 j=A.bem(k)
 i=j.a
 if(i!=null){p.u_(i)
